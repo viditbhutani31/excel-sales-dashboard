@@ -1,6 +1,6 @@
-# 📊 Excel Sales Dashboard
+ Excel Sales Dashboard
 
-## 📌 Project Overview
+ Project Overview
 
 This project is an interactive Excel dashboard created to analyze sales performance across regions, categories, states, and years.
 
@@ -8,7 +8,7 @@ The dashboard provides business insights using Pivot Tables, Pivot Charts, KPI c
 
 ---
 
-## 🚀 Features
+ Features
 
 * KPI Cards for Total Sales, Orders, and Profit
 * Regional Sales Analysis
@@ -19,7 +19,7 @@ The dashboard provides business insights using Pivot Tables, Pivot Charts, KPI c
 
 ---
 
-## 🛠️ Tools Used
+ Tools Used
 
 * Microsoft Excel
 * Pivot Tables
@@ -30,13 +30,13 @@ The dashboard provides business insights using Pivot Tables, Pivot Charts, KPI c
 
 ---
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 
 ![Dashboard Preview](dashboard_preview.png)
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 
 * California generated the highest sales and profit.
 * Technology and Copiers were among the most profitable categories.
